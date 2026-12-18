@@ -23,7 +23,7 @@ The system also provides user authentication and role-based access control to en
 ## Installation and Setup
 
 1. Clone the repository:
- -  git clone YOUR_GITHUB_REPOSITORY_URL
+ -  git clone https://github.com/Mohd-Akhlaq/inventory-order-api.git
 2. Navigate to the project folder:
  -  cd inventory-order-api
 3. Install dependencies:
